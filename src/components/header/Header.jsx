@@ -298,6 +298,7 @@ function Header() {
             <div className={styles.linksList}>
 
               <h3>{t(`${categories[catalog].category}`)}</h3>
+              <p></p>
               <div className={styles.podCategoties}>
                 {categories[catalog].items.map(item => {
                   return (
