@@ -1,0 +1,150 @@
+.cars {
+    display: flex;
+    flex-direction: row;
+    margin-left: 120px;
+    margin-top: 37px;
+    gap: 16px;
+}
+
+.car {
+    width: 161px;
+    height: 90px;
+    border-top-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    background: #F2F1F0;
+    padding: 8px;
+    position: relative;
+    transition: 0.3s all;
+
+    >h3 {
+        font-weight: 400;
+    }
+
+    >img {
+        position: absolute;
+        right: 0px;
+        top: 35px;
+    }
+
+
+}
+.car:hover{
+    transform: scale(1.05);
+}
+.car:nth-child(1){
+    width: 161px;
+}
+.car:nth-child(2) {
+    position: relative;
+    width: 170px;
+    >img {
+        position: absolute;
+        top: 10px;
+    }
+}
+
+.car:nth-child(3) {
+    position: relative;
+    width: 139px;
+    >img {
+        position: absolute;
+        top: 25px;
+    }
+}
+.car:nth-child(4) {
+    width: 171px;
+}
+.car:nth-child(5) {
+    position: relative;
+    width: 146px;
+    >img {
+        position: absolute;
+        top: 15px;
+    }
+}
+
+.car:nth-child(6) {
+    position: relative;
+    width: 163px;
+    >img {
+        position: absolute;
+        top: 20px;
+    }
+}
+
+.car:nth-child(7) {
+    width: 146px;
+    position: relative;
+    background: #79ACBD66;
+
+    >img {
+        position: absolute;
+        top: 25px;
+    }
+}
+
+/* cards */
+.hero {
+    margin-left: 120px;
+    margin-top: 48px;
+    >h3{
+        font-size: 14px;
+        color: #1c1819;
+        font-weight: 500;
+        line-height: 100%;
+    }
+}
+
+.heroContainer {
+    width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 24px;
+}
+.card{
+    border: 1px solid #CFCFCF;
+    width: 289px;
+    border-radius: 8px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.content{
+    padding: 8px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 8px;
+    >h2{
+        font-weight: 500;
+        color: #0C4A60;
+        font-size: 16px;
+    }
+    >h3{
+        background: #FF6C2C;
+        color: #fff;
+        border-radius: 4px;
+        padding: 4px;
+        width: 99px;
+        height: 25px;
+
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 100%;
+        text-align: center;
+    }
+    >h4{
+        font-weight: 400;
+        color: #1c1819;
+        font-size: 14px;
+    }
+    >p{
+        font-size: 12px;
+        font-weight: 400;
+        color: #59595e;
+    }
+}
+.card:hover{
+    transform: translateY(-10px);
+    transition: 0.3s all;
+}
